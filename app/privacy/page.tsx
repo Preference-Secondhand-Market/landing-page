@@ -109,8 +109,8 @@ export default function Privacy() {
             <h2 className="text-xl font-semibold text-gray-900 mb-4">7. 개인정보보호책임자</h2>
             <div className="bg-blue-50 p-4 rounded-lg">
               <p className="text-sm text-gray-700">
-                <strong>담당자:</strong> 개인정보보호책임자<br />
-                <strong>연락처:</strong> privacy@example.com<br />
+                <strong>담당자:</strong> 이제우<br />
+                <strong>연락처:</strong> jaewoo0254@gmail.com<br />
                 <strong>처리시간:</strong> 평일 09:00 ~ 18:00
               </p>
             </div>

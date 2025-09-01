@@ -13,7 +13,7 @@ export default function Footer() {
             </p>
             <div className="flex space-x-4">
               <div className="text-gray-400 text-sm">
-                📧 contact@example.com
+                📧 jaewoo0254@gmail.com
               </div>
             </div>
           </div>
